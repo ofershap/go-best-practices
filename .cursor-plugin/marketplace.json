@@ -1,0 +1,18 @@
+{
+  "name": "go-best-practices",
+  "owner": {
+    "name": "Ofer Shapira",
+    "email": "ofer@shapira.dev"
+  },
+  "metadata": {
+    "description": "Modern Go patterns — error handling, concurrency, structured logging with slog, and Go 1.22+ features agents miss",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "go-best-practices",
+      "source": ".",
+      "description": "Modern Go patterns — error handling, concurrency, structured logging with slog, and Go 1.22+ features agents miss"
+    }
+  ]
+}

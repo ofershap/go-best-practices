@@ -1,0 +1,18 @@
+---
+description: Go Best Practices - enforces current best practices when working with Go code
+alwaysApply: true
+---
+
+When writing or modifying Go code:
+
+1. **Wrap all errors with context** — Use `fmt.Errorf("context: %w", err)` instead of `return err`. Never propagate bare errors.
+
+2. **Use slog for logging** — Use `log/slog` (slog.Info, slog.Error, slog.Debug) instead of `log` package. No log.Printf.
+
+3. **Context as first parameter** — Pass `context.Context` as the first argument to functions. Never store context in struct fields.
+
+4. **Error checking** — Use `errors.Is(err, target)` and `errors.As(err, &target)` for error checks. Never use `==` or type assertion on errors.
+
+5. **Go 1.22+ patterns** — Prefer `for i := range n` over `for i := 0; i < n; i++`. Do not add unnecessary loop variable shadow copies (Go 1.22 fixed capture).
+
+6. **Goroutine lifecycle** — Every goroutine must have an exit path. Use context cancellation, done channels, or errgroup. Never spawn unbounded goroutines that cannot stop.

@@ -1,0 +1,26 @@
+{
+  "name": "go-best-practices",
+  "displayName": "Go Best Practices",
+  "version": "0.1.0",
+  "description": "Modern Go patterns — error handling, concurrency, structured logging with slog, and Go 1.22+ features agents miss",
+  "author": {
+    "name": "Ofer Shapira",
+    "email": "ofer@shapira.dev",
+    "url": "https://github.com/ofershap"
+  },
+  "homepage": "https://github.com/ofershap/go-best-practices",
+  "repository": "https://github.com/ofershap/go-best-practices",
+  "license": "MIT",
+  "keywords": [
+    "go",
+    "golang",
+    "go-best-practices",
+    "backend",
+    "concurrency",
+    "cursor-plugin",
+    "claude-code",
+    "ai-agent",
+    "best-practices"
+  ],
+  "logo": "assets/logo.svg"
+}
